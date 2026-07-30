@@ -1,0 +1,14 @@
+{
+  "name": "lms-screenshot-converter",
+  "version": "1.0.0",
+  "description": "Convert SVG screenshots to PNG using Puppeteer",
+  "main": "scripts/convert-svg-to-png.js",
+  "scripts": {
+    "convert-screenshots": "node scripts/convert-svg-to-png.js"
+  },
+  "author": "shitiz777",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^21.3.8"
+  }
+}
