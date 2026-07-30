@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style>
+    .bg{fill:#f7fafc}
+    .header{fill:#ed64a6}
+    .card{fill:#fff;stroke:#e2e8f0}
+    .title{fill:#0b1220;font-family:Arial,sans-serif;font-size:24px;font-weight:700}
+    .muted{fill:#718096;font-family:Arial,sans-serif;font-size:14px}
+  </style>
+  <rect class="bg" width="1200" height="800"/>
+  <rect class="header" x="0" y="0" width="1200" height="72"/>
+  <text x="24" y="44" fill="#fff" font-family="Arial, sans-serif" font-size="20">Library Management System — Borrow</text>
+
+  <g transform="translate(80,120)">
+    <rect class="card" x="0" y="0" width="1040" height="600" rx="8"/>
+    <text class="title" x="28" y="48">Borrow Book</text>
+    <text class="muted" x="28" y="78">Choose member and book to record a borrow</text>
+    <rect x="28" y="110" width="980" height="86" fill="#fff" stroke="#edf2f7" rx="6"/>
+    <text class="muted" x="40" y="150">Member: [select]</text>
+    <rect x="28" y="210" width="980" height="86" fill="#fff" stroke="#edf2f7" rx="6"/>
+    <text class="muted" x="40" y="250">Book: [search/select]</text>
+    <rect x="28" y="320" width="980" height="86" fill="#2b6cb0" rx="6"/>
+    <text x="518" y="375" fill="#fff" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Confirm Borrow</text>
+  </g>
+</svg>

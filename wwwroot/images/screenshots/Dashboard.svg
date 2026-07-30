@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style>
+    .bg{fill:#f5f7fb}
+    .header{fill:#2b6cb0}
+    .sidebar{fill:#1a365d}
+    .card{fill:#ffffff;stroke:#e2e8f0}
+    .muted{fill:#718096;font-family:Arial,sans-serif;font-size:16px}
+    .title{fill:#0b1220;font-family:Arial,sans-serif;font-size:28px;font-weight:700}
+  </style>
+  <rect class="bg" width="1200" height="800"/>
+  <rect class="header" x="0" y="0" width="1200" height="72" rx="0"/>
+  <text x="24" y="44" fill="#fff" font-family="Arial, sans-serif" font-size="20">Library Management System — Dashboard</text>
+  <rect class="sidebar" x="0" y="72" width="220" height="728"/>
+  <text x="28" y="110" fill="#fff" font-family="Arial, sans-serif" font-size="18">Menu</text>
+
+  <g transform="translate(260,100)">
+    <rect class="card" x="0" y="0" width="880" height="120" rx="8"/>
+    <text class="title" x="20" y="42">Overview</text>
+    <text class="muted" x="20" y="78">Total Books: 1,240    |   Total Members: 632    |   Borrowed Today: 24</text>
+  </g>
+
+  <g transform="translate(260,240)">
+    <rect class="card" x="0" y="0" width="420" height="220" rx="8"/>
+    <text class="title" x="20" y="36">Recent Borrows</text>
+    <rect x="20" y="56" width="360" height="140" fill="#f8fafc" stroke="#edf2f7" rx="6"/>
+    <text class="muted" x="40" y="88">1. Alice — Introduction to C#</text>
+    <text class="muted" x="40" y="114">2. Bob — Learning HTML & CSS</text>
+    <text class="muted" x="40" y="140">3. Carol — JavaScript Deep Dive</text>
+  </g>
+
+  <g transform="translate(740,240)">
+    <rect class="card" x="0" y="0" width="400" height="220" rx="8"/>
+    <text class="title" x="20" y="36">Notifications</text>
+    <text class="muted" x="20" y="80">No critical notifications.</text>
+  </g>
+
+  <g transform="translate(260,500)">
+    <rect class="card" x="0" y="0" width="880" height="260" rx="8"/>
+    <text class="title" x="20" y="36">Activity Feed</text>
+    <text class="muted" x="20" y="72">• 10:32 AM — New member registered: Dave</text>
+    <text class="muted" x="20" y="98">• 09:10 AM — Book returned: "Patterns of Enterprise"</text>
+    <text class="muted" x="20" y="124">• 08:45 AM — Book borrowed: "Clean Code"</text>
+  </g>
+</svg>

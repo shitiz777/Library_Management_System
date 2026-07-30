@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style>
+    .bg{fill:#f8fafc}
+    .header{fill:#4c51bf}
+    .sidebar{fill:#2d3748}
+    .card{fill:#fff;stroke:#e2e8f0}
+    .title{fill:#0b1220;font-family:Arial,sans-serif;font-size:24px;font-weight:700}
+    .muted{fill:#718096;font-family:Arial,sans-serif;font-size:14px}
+  </style>
+  <rect class="bg" width="1200" height="800"/>
+  <rect class="header" x="0" y="0" width="1200" height="72"/>
+  <rect class="sidebar" x="0" y="72" width="220" height="728"/>
+  <text x="24" y="44" fill="#fff" font-family="Arial, sans-serif" font-size="20">Library Management System — Student</text>
+
+  <g transform="translate(260,100)">
+    <rect class="card" x="0" y="0" width="880" height="640" rx="8"/>
+    <text class="title" x="20" y="40">Student Profile</text>
+    <text class="muted" x="20" y="74">Name: John Doe</text>
+    <text class="muted" x="20" y="98">ID: S12345</text>
+    <text class="muted" x="20" y="122">Books Borrowed: 3</text>
+
+    <rect x="20" y="150" width="820" height="420" fill="#fdfdfd" stroke="#edf2f7" rx="6"/>
+    <text class="muted" x="40" y="182">Borrowed Books:</text>
+    <text class="muted" x="40" y="212">• Clean Code — Due: 2026-08-05</text>
+    <text class="muted" x="40" y="238">• Learning C# — Due: 2026-08-10</text>
+    <text class="muted" x="40" y="264">• HTML & CSS — Due: 2026-08-12</text>
+  </g>
+</svg>

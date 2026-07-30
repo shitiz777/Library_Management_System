@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <style>
+    .bg{fill:#ffffff}
+    .header{fill:#2f855a}
+    .panel{fill:#f7fafc;stroke:#e6fffa}
+    .title{fill:#0f1724;font-family:Arial,sans-serif;font-size:26px;font-weight:700}
+    .muted{fill:#4a5568;font-family:Arial,sans-serif;font-size:16px}
+  </style>
+  <rect class="bg" width="1200" height="800"/>
+  <rect class="header" x="0" y="0" width="1200" height="72"/>
+  <text x="24" y="44" fill="#fff" font-family="Arial, sans-serif" font-size="20">Library Management System — Login</text>
+
+  <g transform="translate(380,180)">
+    <rect class="panel" x="0" y="0" width="440" height="420" rx="10"/>
+    <text class="title" x="28" y="48">Sign in</text>
+    <text class="muted" x="28" y="88">Enter your username and password to continue</text>
+
+    <rect x="28" y="120" width="384" height="44" rx="6" fill="#fff" stroke="#e2e8f0"/>
+    <text class="muted" x="36" y="150">Username</text>
+
+    <rect x="28" y="176" width="384" height="44" rx="6" fill="#fff" stroke="#e2e8f0"/>
+    <text class="muted" x="36" y="206">Password</text>
+
+    <rect x="28" y="240" width="384" height="44" rx="6" fill="#2f855a"/>
+    <text x="200" y="270" fill="#fff" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">Sign In</text>
+  </g>
+</svg>
