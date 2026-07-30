@@ -1,0 +1,45 @@
+@model LMS.Models.ViewModels.StudentIndexViewModel
+@{
+    Layout = "_Layout";
+}
+<h3>Students</h3>
+<div class="d-flex justify-content-between mb-3">
+    <a class="btn btn-primary" href="/Student/Create">Add Student</a>
+    <form class="d-flex" method="get">
+        <input type="search" name="searchTerm" value="@Model.SearchTerm" class="form-control me-2" placeholder="Search students..." />
+        <button class="btn btn-outline-secondary" type="submit">Search</button>
+        @if (!string.IsNullOrWhiteSpace(Model.SearchTerm))
+        {
+            <a class="btn btn-light ms-2" href="/Student">Clear</a>
+        }
+    </form>
+</div>
+
+<table class="table">
+    <thead><tr><th>Name</th><th>Email</th><th>Phone</th><th>Actions</th></tr></thead>
+    <tbody>
+        @foreach(var s in Model.Students)
+        {
+            <tr>
+                <td>@s.StudentName</td><td>@s.Email</td><td>@s.Phone</td>
+                <td>
+                    <a class="btn btn-sm btn-secondary" href="/Student/Edit/@s.StudentId">Edit</a>
+                    <a class="btn btn-sm btn-danger" href="/Student/Delete/@s.StudentId">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<nav>
+    <ul class="pagination">
+        @{
+            for (int p = 1; p <= Model.TotalPages; p++)
+            {
+                var active = p == Model.CurrentPage ? "active" : "";
+                var url = Url.Action("Index", new { searchTerm = Model.SearchTerm, page = p });
+                <li class="page-item @active"><a class="page-link" href="@url">@p</a></li>;
+            }
+        }
+    </ul>
+</nav>

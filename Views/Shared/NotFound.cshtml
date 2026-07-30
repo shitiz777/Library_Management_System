@@ -1,0 +1,9 @@
+@{
+    Layout = "_Layout";
+    var msg = TempData["ErrorMessage"] as string ?? "The requested resource was not found.";
+}
+<div class="alert alert-warning">
+    <strong>Not Found</strong>
+    <div>@msg</div>
+</div>
+<p><a class="btn btn-secondary" href="/">Back to Home</a></p>

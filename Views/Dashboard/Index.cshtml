@@ -1,0 +1,45 @@
+@model LMS.Models.DashboardModel
+@{
+    Layout = "_Layout";
+}
+@if (TempData["message"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show" role="alert">
+        @TempData["message"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+<div class="row g-3">
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card text-white" style="background:#4e73df">
+            <div class="card-body">
+                <div class="text-uppercase">Total Students</div>
+                <div class="display-6 fw-bold">@Model.TotalStudents</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card text-white" style="background:#1cc88a">
+            <div class="card-body">
+                <div class="text-uppercase">Total Books</div>
+                <div class="display-6 fw-bold">@Model.TotalBooks</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card text-white" style="background:#36b9cc">
+            <div class="card-body">
+                <div class="text-uppercase">Total Librarians</div>
+                <div class="display-6 fw-bold">@Model.TotalLibrarians</div>
+            </div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-lg-3">
+        <div class="card text-white" style="background:#f6c23e">
+            <div class="card-body">
+                <div class="text-uppercase">Total Publications</div>
+                <div class="display-6 fw-bold">@Model.TotalPublications</div>
+            </div>
+        </div>
+    </div>
+</div>

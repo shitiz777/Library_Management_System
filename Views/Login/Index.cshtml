@@ -1,0 +1,22 @@
+@model LMS.Models.LoginModel
+@{
+    Layout = "_Layout";
+}
+<h2>Login</h2>
+
+@if (ViewBag.message != null)
+{
+    <div class="alert alert-danger">@ViewBag.message</div>
+}
+
+<form asp-action="Verify" method="post">
+    <div class="mb-3">
+        <label class="form-label">Username</label>
+        <input asp-for="Username" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Password</label>
+        <input asp-for="Password" type="password" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Login</button>
+</form>

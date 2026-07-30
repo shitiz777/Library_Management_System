@@ -1,0 +1,57 @@
+@model IEnumerable<LMS.Models.Publication>
+@{
+    Layout = "_Layout";
+    var currentType = ViewData["CurrentType"]?.ToString() ?? "Publications";
+    var currentFilter = ViewData["CurrentFilter"] as string;
+    var pageNumber = (int)(ViewData["PageNumber"] ?? 1);
+    var totalPages = (int)(ViewData["TotalPages"] ?? 1);
+}
+<h3>@currentType</h3>
+
+<div class="d-flex justify-content-between mb-3">
+    <a class="btn btn-primary" href="/Publications/Create?type=@currentType">Add New @currentType</a>
+
+    <form class="d-flex" method="get" asp-action="Index">
+        <input type="hidden" name="type" value="@currentType" />
+        <input type="search" name="searchString" value="@currentFilter" class="form-control me-2" placeholder="Search..." />
+        <button class="btn btn-outline-secondary me-2" type="submit">Search</button>
+        @if (!string.IsNullOrWhiteSpace(currentFilter))
+        {
+            <a class="btn btn-light" href="/Publications/Index?type=@currentType">Clear</a>
+        }
+    </form>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr><th>Title</th><th>Publisher</th><th>Published</th><th>Available</th><th>Actions</th></tr>
+    </thead>
+    <tbody>
+    @foreach(var p in Model)
+    {
+        <tr>
+            <td>@p.Title</td>
+            <td>@p.Publisher</td>
+            <td>@p.PublishedDate.ToString("yyyy-MM-dd")</td>
+            <td>@(p.IsAvailable ? "Yes" : "No")</td>
+            <td>
+                <a class="btn btn-sm btn-secondary" href="/Publications/Edit/@p.Id">Edit</a>
+                <a class="btn btn-sm btn-danger" href="/Publications/Delete/@p.Id">Delete</a>
+            </td>
+        </tr>
+    }
+    </tbody>
+</table>
+
+<nav aria-label="Page navigation">
+    <ul class="pagination">
+        @{
+            for (int p = 1; p <= totalPages; p++)
+            {
+                var active = p == pageNumber ? "active" : "";
+                var url = Url.Action("Index", new { type = currentType, searchString = currentFilter, pageNumber = p });
+                <li class="page-item @active"><a class="page-link" href="@url">@p</a></li>;
+            }
+        }
+    </ul>
+</nav>
